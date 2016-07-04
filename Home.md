@@ -27,6 +27,10 @@ The console port jack varies from router to router. It can be any of:
 
 **IOX** is an extension of the **IOS** which allows the router to run two separate operating systems at the same time: Cisco's **IOS** and a flavor of Linux called **Yocto Linux**.
 
+Linux is split between two partitions:
+* **/** - root filesystem ~400MB
+* **/software** - partition unaffected by IOX or IOS reflash ~800MB
+
 ## Cisco Terminal Basics
 
 Cisco terminal runs in one of four **modes** which are presented in the following table:
